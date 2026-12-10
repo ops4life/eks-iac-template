@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.3](https://github.com/ops4life/eks-iac-template/compare/v1.2.2...v1.2.3) (2026-12-10)
+
+
+### Bug Fixes
+
+* **ci:** migrate pull_request_target workflows to pull_request ([#55](https://github.com/ops4life/eks-iac-template/issues/55)) ([20e58ff](https://github.com/ops4life/eks-iac-template/commit/20e58ff9e12988748ab08df8664943c6dc55685e))
+
 ## [1.2.2](https://github.com/ops4life/eks-iac-template/compare/v1.2.1...v1.2.2) (2026-11-23)
 
 
