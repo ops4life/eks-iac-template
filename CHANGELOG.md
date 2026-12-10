@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.4](https://github.com/ops4life/eks-iac-template/compare/v1.2.3...v1.2.4) (2026-12-10)
+
+
+### Bug Fixes
+
+* **ci:** grant statuses:write permission for lint-pr workflow ([#56](https://github.com/ops4life/eks-iac-template/issues/56)) ([972cf1d](https://github.com/ops4life/eks-iac-template/commit/972cf1db430f47951aaab14d4a44589b5a1bd844))
+
 ## [1.2.3](https://github.com/ops4life/eks-iac-template/compare/v1.2.2...v1.2.3) (2026-12-10)
 
 
